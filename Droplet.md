@@ -10,4 +10,4 @@ Please follow the steps:
 1. Select the SRS image.
 1. Open the mgmt like http://your-ip/mgmt
 1. Setup the password.
-1. Done
+1. Follow the instructions in the page.
