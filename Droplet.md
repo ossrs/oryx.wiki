@@ -11,3 +11,5 @@ Please follow the steps:
 1. Open the mgmt like http://your-ip/mgmt
 1. Setup the password.
 1. Follow the instructions in the page.
+
+File issue at [issues](https://github.com/ossrs/srs-cloud/issues/new).
