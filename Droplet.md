@@ -4,5 +4,10 @@ Welcome to DigitalOcean's 1-Click SRS Droplet.
 
 ## Usage
 
-Please [create a droplet](https://cloud.digitalocean.com/droplets/new), select the SRS image, 
-then open the mgmt like http://your-ip/mgmt, setup the password, done.
+Please follow the steps:
+
+1. [Create a droplet](https://cloud.digitalocean.com/droplets/new).
+1. Select the SRS image.
+1. Open the mgmt like http://your-ip/mgmt
+1. Setup the password.
+1. Done
