@@ -12,4 +12,5 @@ Please follow the steps:
 1. Setup the password.
 1. Follow the instructions in the page.
 
+If you're blocked, please contact us with [Discord](https://discord.gg/yZ4BnPmHAd) or
 File issue at [issues](https://github.com/ossrs/srs-cloud/issues/new).
